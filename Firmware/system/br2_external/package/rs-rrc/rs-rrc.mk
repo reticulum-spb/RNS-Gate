@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-RS_RRC_VERSION = 6307592f77ddc5f099c8d7f5a35824d8326de9ff
+RS_RRC_VERSION = 0febd679dcf08829830bab9e1b8d2ed684bebd67
 RS_RRC_SITE = https://github.com/reticulum-spb/rsRRC
 RS_RRC_SITE_METHOD = git
 

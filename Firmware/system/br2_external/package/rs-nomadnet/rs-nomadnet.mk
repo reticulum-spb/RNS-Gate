@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-RS_NOMADNET_VERSION = 0de1d98fa7e7588708589684749d4f275df15956
+RS_NOMADNET_VERSION = e965302751cde97125186c124c6c03b0159c690e
 RS_NOMADNET_SITE = https://github.com/reticulum-spb/rsNomadNet
 RS_NOMADNET_SITE_METHOD = git
 RS_NOMADNET_DEPENDENCIES = rs-reticulum rs-lxmf rs-rrc rs-rrc-client

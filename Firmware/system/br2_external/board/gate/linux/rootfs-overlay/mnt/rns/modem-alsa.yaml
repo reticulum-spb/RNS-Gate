@@ -1,0 +1,3 @@
+config_file: /mnt/rns/modem.yaml
+phy_profile: 0
+payload_profile: 17

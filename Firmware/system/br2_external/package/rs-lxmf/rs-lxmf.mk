@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-RS_LXMF_VERSION = 7383ab6a31f3af74fb8f3fd74948795b78d6c473
+RS_LXMF_VERSION = bfb4e6d0955a11bc18a1335dc55b6a66d55a2772
 RS_LXMF_SITE = https://github.com/reticulum-spb/rsLXMF
 RS_LXMF_SITE_METHOD = git
 RS_LXMF_DEPENDENCIES = host-rustc rs-reticulum
