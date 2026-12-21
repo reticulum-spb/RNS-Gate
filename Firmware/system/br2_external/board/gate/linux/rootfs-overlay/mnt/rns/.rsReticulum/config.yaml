@@ -27,7 +27,7 @@ interfaces:
     target_host: 78.37.8.219
     target_port: 2397
 
- - type: plugin
+  - type: plugin
     name: SPI Lora
     enabled: true
     plugin: sx1262
